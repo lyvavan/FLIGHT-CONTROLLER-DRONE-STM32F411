@@ -3,7 +3,12 @@ FC STM32F411 WITH MPU9250 AND RX TBS NANO PRO
 ## FEATURE
 
 - UART DMA
-- TIMER INTERUPT
+- TIMER INTERRUPT
 - SORT UART COMMUNICATE WITH ESP8266
 - DSHOT 300
-- C language
+- Embedded Programming in C
+## Development Environment
+- KeilC
+- STM32 CubeMX
+- STM32 HAL Library
+- C Programming Languag
